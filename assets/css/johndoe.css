@@ -11190,7 +11190,7 @@ p {
   border-radius: 0;
   padding-bottom: 4px;
   margin: 0 auto 20px;
-  max-width: 600px;
+  max-width: 80%;
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
@@ -11443,17 +11443,19 @@ pre .code {
   position: absolute;
   left: 50%;
   top: 50%;
+  background: linear-gradient(90deg, rgba(208,209,204,1) 40%, rgba(187,183,180,255) 60%);
   -webkit-transform: translate(-50%, -50%);
       -ms-transform: translate(-50%, -50%);
           transform: translate(-50%, -50%);
   -weblit-transform: translate(-50%, -50%);
-  border: 10px solid white;
+  border: 6px solid white;
   -webkit-transition: .5s !important;
   transition: .5s !important;
   -weblit-transition: .5s !important;
   z-index: 2;
   box-shadow: 0 5px 1px rgba(128, 128, 128, 0.13);
-  width: 170px;
+  width: 190px;
+  height: 190px;
   border-radius: 50%;
 }
 

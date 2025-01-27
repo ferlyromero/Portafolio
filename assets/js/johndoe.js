@@ -55,4 +55,17 @@ $(window).on("load", function() {
     });
 });
 
+    function calcularEdad(fechaNacimiento) {
+    const hoy = new Date();
+    const nacimiento = new Date(fechaNacimiento);
+    let edad = hoy.getFullYear() - nacimiento.getFullYear();
+    const mes = hoy.getMonth() - nacimiento.getMonth();
+    if (mes < 0 || (mes === 0 && hoy.getDate() < nacimiento.getDate())) {
+        edad--;
+    }
+    return edad;
+    }
 
+    const fechaNacimiento = '2001-11-26'; // Reemplaza con tu fecha de nacimiento
+    const edad = calcularEdad(fechaNacimiento);
+    document.getElementById('edad').innerText = edad;
