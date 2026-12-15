@@ -1,632 +1,352 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Start your development with JohnDoe landing page.">
-    <meta name="author" content="Devcrud">
-    <title>Ferly Romero | Portafolio</title>
-    <!-- font icons -->
-    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
-    <!-- Bootstrap + JohnDoe main styles -->
-    <link rel="stylesheet" href="assets/css/johndoe.css">
-    <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/11088/11088003.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ferly Romero - Community Manager and Social Media Manager.">
+  <title>Ferly Romero | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="shortcut icon" href="https://i.pinimgproxy.com/?url=aHR0cHM6Ly9jZG4taWNvbnMtcG5nLmZsYXRpY29uLmNvbS8yNTYvNzc1NC83NzU0NzgyLnBuZw==&ts=1797288710&sig=05deb8350a671e42063f81d0ba96b671236e76877c06cc67ebc9a94130a7f4ac">
 </head>
+<body>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
-    <header class="header">
-        <div class="container">
-            <ul class="social-icons pt-3">
-                <li class="social-item">
-                    <a class="social-link text-light"
-                        href="https://mail.google.com/mail/u/1/?view=cm&fs=1&to=ferly26romero@gmail.com&tf=1">
-                        <i class="ti-google" aria-hidden="true"></i>
-                    </a>
-                </li>
-                <li class="social-item">
-                    <a class="social-link text-light"
-                        href="https://www.instagram.com/ferlyromero?igsh=bnd1ODBsOGNnaXUy">
-                        <i class="ti-instagram" aria-hidden="true"></i>
-                    </a>
-                </li>
-                <li class="social-item"><a class="social-link text-light"
-                        href="https://wa.me/+584243136104?text=Quisiera+información+sobre+el+servicio+de+marketing"><i
-                            class="ti-mobile" aria-hidden="true"></i></a></li>
-            </ul>
-            <div class="header-content">
-                <h4 class="header-subtitle">Hola, soy</h4>
-                <h1 class="header-title">Ferly Romero</h1>
-                <h6 class="header-mono">Community Manager | Social Media Manager</h6>
-            </div>
+  <!-- HERO / PORTADA -->
+  <header id="inicio" class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__subtitle" data-i18n="hero.greeting">Hi, I'm</p>
+      <h1 class="hero__title">Ferly Romero</h1>
+      <p class="hero__role" data-i18n="hero.role">Community Manager | Social Media Manager</p>
+    </div>
+  </header>
+
+<!-- NAVEGACIÓN PRINCIPAL CON AVATAR CENTRAL -->
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <ul class="navbar__list">
+        <li><a href="#inicio" class="navbar__link" data-i18n="nav.home">Home</a></li>
+        <li><a href="#acerca" class="navbar__link" data-i18n="nav.about">About</a></li>
+      </ul>
+
+      <div class="navbar__brand">
+        <img src="assets/img/avatar.jpg" alt="Portrait of Ferly Romero" class="navbar__avatar" width="120" height="120">
+        <div class="navbar__brand-text">
+          <strong>Ferly Romero</strong>
+          <span data-i18n="hero.role">Community Manager | Social Media Manager</span>
         </div>
-    </header>
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white" data-spy="affix" data-offset-top="510">
-        <div class="container">
-            <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse"
-                data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse mt-sm-20 navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav m-auto">
-                    <li class="nav-item mr-4">
-                        <a href="#home" class="nav-link">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">Acerca de</a>
-                    </li>
-                </ul>
-                <ul class="navbar-nav brand">
-                    <img src="assets/imagenes/avatar.jpg" alt="" class="brand-img">
-                    <li class="brand-txt">
-                        <h5 class="brand-title">Ferly Romero</h5>
-                        <div class="brand-subtitle">Community Manager | Social Media Manager</div>
-                    </li>
-                </ul>
-                <ul class="navbar-nav m-auto">
-                    <li class="nav-item mr-4">
-                        <a href="#portafolio" class="nav-link">Portafolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#habilidades" class="nav-link">Habilidades</a>
-                    </li>
-                </ul>
-            </div>
+      </div>
+
+      <div class="navbar__right">
+        <ul class="navbar__list">
+          <li><a href="#portafolio" class="navbar__link" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="#habilidades" class="navbar__link" data-i18n="nav.skills">Skills</a></li>
+        </ul>
+
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="nl">NL</button>
         </div>
-    </nav>
+      </div>
+    </div>
+  </nav>
 
-    <section class="section bg-custom-gray pb-0" id="about">
-        <div class="container-fluid">
-            <div class="row about-section">
-                <div class="col-lg-4 about-card">
-                    <h3 class="font-weight-light">¿Quién soy?</h3>
-                    <span class="line mb-5"></span>
-                    <p class="mt-20 info">Tengo <span id="edad"></span> años, Venezolana y Técnico Superior Universitario de publicidad y mercadeo.
-                        Gracias a mi pasión por las redes sociales decidi empezar a ayudar a emprendedores y dueños de
-                        negocios a potenciar su marca en redes sociales.
-                    </p>
-                    <a href="assets/Curriculum Ferly Romero.pdf" download="Curriculum Ferly Romero.pdf"><button
-                            class="btn btn-outline-danger">Descargar CV</button></a>
+  <main>
+    <!-- ACERCA DE (3 COLUMNAS) -->
+    <section id="acerca" class="section about">
+      <div class="container about__grid">
 
+        <!-- Columna 1: Quién soy -->
+        <article class="about__card">
+          <h2 class="about__heading" data-i18n="about.whoTitle">Who am I?</h2>
+          <p class="about__text" data-i18n="about.whoText">
+            I'm 25 years old, Venezuelan, and hold an Associate Degree in Advertising and Marketing. With 4 years of experience in content strategy, audiovisual production, and digital campaigns focused on brand growth and visibility.
+          </p>
+          <a href="assets/docs/CV FERLY ROMERO.pdf" class="btn btn--primary" download data-i18n="about.downloadCv">Download CV</a>
+        </article>
 
-                </div>
-                <div class="col-lg-4 about-card">
-                    <h3 class="font-weight-light">Información Personal</h3>
-                    <span class="line mb-5"></span>
-                    <ul class="mt40 info list-unstyled">
-                        <li><span style="font-size: 18px;">Fecha de nacimiento</span> : 26/11/2001</li>
-                        <li><span style="font-size: 18px;">Correo</span> : ferly26romero@gmail.com</li>
-                        <li><span style="font-size: 18px;">Teléfono</span> : <a
-                                href="https://wa.me/+584243136104?text=Quisiera+información+sobre+el+servicio+de+marketing">+(58)
-                                424-3136104</a></li>
-                    </ul>
-                    <ul class="social-icons pt-3">
-                        <li class="social-item"><a class="social-link"
-                                href="https://mail.google.com/mail/u/1/?view=cm&fs=1&to=ferly26romero@gmail.com&tf=1"><i
-                                    class="ti-google icon-lg" aria-hidden="true"></i></a></li>
-                        <li class="social-item"><a class="social-link"
-                                href="https://www.instagram.com/ferlyromero?igsh=bnd1ODBsOGNnaXUy"><i
-                                    class="ti-instagram icon-lg" aria-hidden="true"></i></a></li>
-                        <li class="social-item"><a class="social-link"
-                                href="https://wa.me/+584243136104?text=Quisiera+información+sobre+el+servicio+de+marketing"><i
-                                    class="ti-mobile icon-lg" aria-hidden="true"></i></a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-4 about-card">
-                    <h3 class="font-weight-light">Habilidades Técnicas</h3>
-                    <span class="line mb-3"></span>
-                    <div class="row">
-                        <div class="col">
-                            <ul class="habilidad">
-                                <li>
-                                    <h6>Estrategias.</h6>
-                                </li>
-                                <li>
-                                    <h6>Creacion de Contenido.</h6>
-                                </li>
-                                <li>
-                                    <h6>Gestión y monitoreo de redes sociales</h6>
-                                </li>
-                                <li>
-                                    <h6>Planificación de contenido.</h6>
-                                </li>
-                                <li>
-                                    <h6>Edición de video basico.</h6>
-                                </li>
-                                <li>
-                                    <h6>Copywriting.</h6>
-                                </li>
-                            </ul>
-                            <hr>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <!-- Columna 2: Información Personal -->
+        <article class="about__card about__card--bordered">
+          <h2 class="about__heading" data-i18n="about.infoTitle">Personal Info</h2>
+          <ul class="info-list">
+            <li><strong data-i18n="about.birthLabel">Date of birth:</strong> 26/11/2001</li>
+            <li><strong data-i18n="about.emailLabel">Email:</strong> <a href="mailto:ferly26romero@gmail.com">ferly26romero@gmail.com</a></li>
+            <li><strong data-i18n="about.phoneLabel">Phone:</strong> <a href="https://wa.me/31621309375" class="navbar__link" target="_blank" rel="noopener noreferrer">+(31) 621309375</a></li>
+          </ul>
+        </article>
+
+        <!-- Columna 3: Habilidades Técnicas -->
+        <article class="about__card">
+          <h2 class="about__heading" data-i18n="about.skillsTitle">Technical Skills</h2>
+          <ul class="skills-summary">
+            <li data-i18n="skill.strategy">Strategies.</li>
+            <li data-i18n="skill.contentCreation">Content Creation.</li>
+            <li data-i18n="skill.management">Social media management &amp; monitoring.</li>
+            <li data-i18n="skill.planning">Content planning.</li>
+            <li data-i18n="skill.videoEditing">Video editing.</li>
+            <li data-i18n="skill.copywriting">Copywriting.</li>
+          </ul>
+        </article>
+
+      </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section class="section bg-custom-gray pt-5" id="portafolio">
-        <div class="container">
-            <h1 class="mb-5"><span class="text-danger">M</span>i <span class="text-danger">P</span>ortafolio</h1>
-            <div class="portfolio">
-                <div class="filters d-flex flex-wrap justify-content-center">
-                    <a href="#" data-filter=".destacado" class="active">
-                        Destacado
-                    </a>
-                    <a href="#" data-filter=".dt_travel">
-                        Dt Travel
-                    </a>
-                    <a href="#" data-filter=".brido">
-                        Grupo Brido
-                    </a>
-                    <a href="#" data-filter=".americas">
-                        C.C Las Américas
-                    </a>
-                    <a href="#" data-filter=".conciertos">
-                        Conciertos
-                    </a>
-                    <a href="#" data-filter=".doblelys">
-                        Doblelys
-                    </a>
-                </div>
-                <div class="portfolio-container">
+    <!-- PORTAFOLIO FILTRABLE -->
+    <section id="portafolio" class="section section--alt portfolio">
+      <div class="container">
+        <h2 class="section__title" data-i18n="portfolio.title">My Portfolio</h2>
 
-                    <!--Dt Travel-->
-                    <div class="col-md-6 col-lg-4 dt_travel">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/dt_travel/IMG_9577.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">FEED</h6>
-                                    <p class="subtitle">Cuenta oficial DT Travel</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/dt_travel/IMG_9579.JPG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/dt_travel/IMG_9582.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">HISTORIA</h6>
-                                    <p class="subtitle">Llamado a la acción personalizado</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/dt_travel/IMG_9583.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">HISTORIA</h6>
-                                    <p class="subtitle">Llamado a la acción personalizado</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--Grupo Brido-->
-                    <div class="col-md-6 col-lg-4 brido">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/brido/IMG_9584.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">FEED</h6>
-                                    <p class="subtitle">Cuenta oficial Grupo Brido</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 brido">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/brido/IMG_9585.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                    <!-- <a class="img-popup" href="assets/imagenes/brido/IMG_9585.PNG">Ver mas</a> -->
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 brido">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/brido/IMG_0342.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel promocional</p>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 brido">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/brido/IMG_9586.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">HISTORIA</h6>
-                                    <p class="subtitle">Llamado a la acción personalizado</p>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 brido">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/brido/IMG_0341.MP4" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel promocional</p>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--CC Las Americas-->
-                    <div class="col-md-6 col-lg-4 americas">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/americas/IMG_1784.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">FEED</h6>
-                                    <p class="subtitle">Cuenta oficial C.C Las Américas</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 americas">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/americas/IMG_1786.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 americas destacado">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/americas/IMG_1785.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">HISTORIA</h6>
-                                    <p class="subtitle">Llamado a la acción personalizado</p>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 americas">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/americas/IMG_1787.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--Conciertos-->
-                    <div class="col-md-6 col-lg-4 conciertos">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/conciertos/IMG_9388.JPG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">Concierto Los Menores</h6>
-                                    <p class="subtitle">Co-Productor</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 conciertos">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/conciertos/IMG_0156.JPG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">Bera Fest</h6>
-                                    <p class="subtitle">Producción Audiovisual</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 conciertos">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/conciertos/IMG_8690.JPG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">Concierto Hermanos Borja</h6>
-                                    <p class="subtitle">Co-Director Audiovisual</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--Doblelys-->
-                    <div class="col-md-6 col-lg-4 doblelys">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/doblelys/IMG_9590.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">FEED</h6>
-                                    <p class="subtitle">Cuenta oficial Doblelys</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 doblelys">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/doblelys/IMG_9594.jpg" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">FOTOGRAFÍA</h6>
-                                    <p class="subtitle">Creación de producto</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 doblelys">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/doblelys/IMG_8694.webm" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel en colaboración promocional de servicio</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!--Destacado-->
-                    <div class="col-md-6 col-lg-4 doblelys destacado">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/doblelys/IMG_8452.webm" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel en colaboración promocional de producto</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel destacado">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/dt_travel/IMG_9578.MP4" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel como imagen de marca</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel destacado">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/dt_travel/IMG_9580.JPG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 dt_travel destacado">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/dt_travel/IMG_9581.MOV" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">HISTORIA</h6>
-                                    <p class="subtitle">Llamado a la acción personalizado</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 doblelys destacado">
-                        <div class="portfolio-item">
-                            <video class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates" autoplay
-                                loop muted>
-                                <source src="assets/imagenes/doblelys/IMG_0079.webm" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                            <div class="content-holder">
-
-                                <div class="text-holder">
-                                    <h6 class="title">REEL</h6>
-                                    <p class="subtitle">Reel en colaboración promocional de servicio</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-4 destacado">
-                        <div class="portfolio-item">
-                            <img src="assets/imagenes/brido/IMG_9585.PNG" class="img-fluid"
-                                alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <div class="text-holder">
-                                    <h6 class="title">POST</h6>
-                                    <p class="subtitle">Trabajo de la mano con equipo de diseño</p>
-                                    <a class="img-popup" href="assets/imagenes/brido/IMG_9585.PNG">Ver mas</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- End of portfolio section -->
-    <section class="section bg-custom-gray" id="habilidades">
-        <div class="container">
-            <h1 class="mb-5"><span class="text-danger">H</span>abilidades <span class="text-danger">T</span>écnicas</h1>
-            <div class="row justify-content-around">
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://th.bing.com/th/id/OIP.7tnrBudC6JftzvMdyKv6ewAAAA?rs=1&pid=ImgDetMain" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://freelogopng.com/images/all_img/1656733637logo-canva-png.png" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://freelogopng.com/images/all_img/1664284918capcut-icon-png.png" />
-                </div>
-            </div>
-            <div class="row mt-4 justify-content-around">
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://www.pngall.com/wp-content/uploads/9/Google-Drive-Logo-PNG-HD-Image.png" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://is4-ssl.mzstatic.com/image/thumb/Purple114/v4/da/c7/22/dac72219-96a2-fd71-12f6-30d7f07e7026/AppIcon-0-2x-4-0-85-220.png/1200x630bb.png" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/2048px-Slack_icon_2019.svg.png" />
-                </div>
-            </div>
+        <!-- Botones de filtro -->
+        <div class="filters" role="tablist" aria-label="Portfolio categories">
+          <button type="button" class="filter-btn is-active" data-filter="destacados" data-i18n="filter.featured">Featured</button>
+          <button type="button" class="filter-btn" data-filter="intelligent-sound">Intelligent Sound</button>
+          <button type="button" class="filter-btn" data-filter="tigres-de-aragua">Tigres de Aragua</button>
+          <button type="button" class="filter-btn" data-filter="josmery-silva">Josmery Silva</button>
+          <button type="button" class="filter-btn" data-filter="conciertos" data-i18n="filter.concerts">Concerts</button>
+          <button type="button" class="filter-btn" data-filter="las-americas">C.C Las Américas</button>
         </div>
 
-        <div class="container mt-5">
-            <h1 class="mb-3"><span class="text-danger">P</span>lataformas</h1>
-            <div class="row justify-content-around">
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://static.vecteezy.com/system/resources/previews/017/743/717/original/instagram-icon-logo-free-png.png" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://th.bing.com/th/id/OIP.p7ZAqlSepQE25NbEce50hgHaHa?rs=1&pid=ImgDetMain" />
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-3 col-4">
-                    <img class="rounded-circle shadow-4-strong img-thumbnail" alt="avatar2"
-                        src="https://th.bing.com/th/id/OIP.0V7Otsggb8RG9P1hy1RHrwAAAA?rs=1&pid=ImgDetMain" />
-                </div>
-            </div>
+        <!-- Banner dinámico con logo + enlace al Instagram/Web de la marca activa -->
+        <div id="brand-link-bar" class="brand-bar is-hidden">
+          <div class="brand-bar__info">
+            <img id="brand-bar-logo" src="" alt="" class="brand-bar__logo" width="36" height="36">
+            <span id="brand-bar-name" class="brand-bar__name"></span>
+          </div>
+          <a id="brand-bar-url" href="#" target="_blank" rel="noopener noreferrer" class="brand-bar__btn" data-i18n="brand.visitProfile">
+            Visit profile
+          </a>
         </div>
+
+        <!-- Cuadrícula de proyectos -->
+        <div class="portfolio__grid">
+
+          <!-- Intelligent Sound -->
+          <article class="portfolio-item" data-category="intelligent-sound">
+            <video src="assets/img/intelligent/IMG_9984.MP4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Gamblers Party</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="intelligent-sound">
+            <video src="assets/img/intelligent/IMG_9983.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Gamblers Party</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="intelligent-sound">
+            <video src="assets/img/intelligent/IMG_9985.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.polloBrito">Pollo Brito Concert</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="destacados intelligent-sound">
+            <video src="assets/img/intelligent/Innova.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.innova">Innova Congress</p>
+            </div>
+          </article>
+
+          <!-- Tigres de Aragua -->
+          <article class="portfolio-item" data-category="tigres-de-aragua">
+            <video src="assets/img/tigres/tigres1.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Tigres de Aragua 2026</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="destacados tigres-de-aragua">
+            <video src="assets/img/tigres/tigres2.MP4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Tigres de Aragua 2026</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="tigres-de-aragua">
+            <video src="assets/img/tigres/tigres3.MP4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Tigres de Aragua 2026</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="tigres-de-aragua">
+            <video src="assets/img/tigres/tigres4.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc">Tigres de Aragua 2026</p>
+            </div>
+          </article>
+
+          <!-- Josmery Silva -->
+          <article class="portfolio-item" data-category="josmery-silva">
+            <video src="assets/img/josmery/josme1.MP4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.newYearParty">New Year's Eve Party</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="josmery-silva">
+            <video src="assets/img/josmery/josme2.MP4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.vlog">Vlog</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="destacados josmery-silva">
+            <video src="assets/img/josmery/15s.mp4" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.quinceanera">15th Birthday</p>
+            </div>
+          </article>
+
+          <!-- Conciertos -->
+          <article class="portfolio-item" data-category="conciertos">
+            <img src="assets/img/conciertos/IMG_0156.JPG" alt="Sixto Rein concert post" loading="lazy" width="400" height="500">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">POST</span>
+              <p class="portfolio-item__desc">Sixto Rein</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="conciertos">
+            <img src="assets/img/conciertos/IMG_9388.JPG" alt="Los Menores concert post" loading="lazy" width="400" height="500">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">POST</span>
+              <p class="portfolio-item__desc">Los Menores</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="conciertos">
+            <img src="assets/img/conciertos/IMG_8690.JPG" alt="Luis Fernando Borja concert post" loading="lazy" width="400" height="500">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">POST</span>
+              <p class="portfolio-item__desc">Luis Fernando Borja</p>
+            </div>
+          </article>
+
+          <!-- C.C Las Américas -->
+          <article class="portfolio-item" data-category="las-americas">
+            <img src="assets/img/americas/IMG_1786.PNG" alt="C.C Las Américas Christmas lighting post" loading="lazy" width="400" height="500">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">POST</span>
+              <p class="portfolio-item__desc" data-i18n="item.christmas2024">Christmas Lighting 2024</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="las-americas">
+            <video src="assets/img/americas/IMG_1785.MOV" preload="metadata" muted loop playsinline controls></video>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">REEL</span>
+              <p class="portfolio-item__desc" data-i18n="item.christmas2024">Christmas Lighting 2024</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="las-americas">
+            <img src="assets/img/americas/IMG_1787.PNG" alt="C.C Las Américas Christmas lighting post" loading="lazy" width="400" height="500">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-item__ext"></a>
+            <div class="portfolio-item__overlay">
+              <span class="portfolio-item__tag">POST</span>
+              <p class="portfolio-item__desc" data-i18n="item.christmas2024">Christmas Lighting 2024</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
     </section>
 
-    <footer class="footer py-3">
-        <div class="container">
-            <p class="h6 mb-0 text-light text-center">
-                &copy;
-                <script>document.addEventListener('DOMContentLoaded', function () {
-                        const currentYearElement = document.getElementById('currentYear');
-                        const currentYear = new Date().getFullYear();
-                        currentYearElement.textContent = currentYear;
-                    });</script>
-                <span id="currentYear"></span> Created By <a href="https://fly-creative.rf.gd/?i=1" target="_blank">
-                    <span class="text-danger" title="Bootstrap 4 Themes and Dashboards">Fly Creativos</span>
-                </a>
-            </p>
+    <!-- HABILIDADES Y PLATAFORMAS (ICONOS) -->
+    <section id="habilidades" class="section tools">
+      <div class="container">
+        <h2 class="section__title" data-i18n="tools.skillsTitle">Technical Skills</h2>
+        <div class="tools__grid">
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.7tnrBudC6JftzvMdyKv6ewAAAA?rs=1&pid=ImgDetMain" alt="Design tool icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://freelogopng.com/images/all_img/1656733637logo-canva-png.png" alt="Canva logo" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://freelogopng.com/images/all_img/1664284918capcut-icon-png.png" alt="CapCut logo" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.m6f65hrSs9OQuk7qRtFrqAHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Editing tool icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.b0Lga4_0bJId7JXhPmVROQHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Creative tool icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.nSK70SU9jYkp1qelF7wyWwHaG3?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Social media tool icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://miro.medium.com/v2/resize:fit:512/1*mbaY6uVDPMFbI4YvSjBaNw.png" alt="Marketing tool icon" loading="lazy" width="80" height="80">
+          </div>
         </div>
-    </footer>
 
-    <!-- core  -->
-    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+        <h2 class="section__title tools__subtitle" data-i18n="tools.platformsTitle">Platforms</h2>
+        <div class="tools__grid tools__grid--compact">
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.pYHsG5OTS9o560bpL93jvgHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Social platform icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.p7ZAqlSepQE25NbEce50hgHaHa?rs=1&pid=ImgDetMain" alt="Social platform icon" loading="lazy" width="80" height="80">
+          </div>
+          <div class="tool-card">
+            <img src="https://th.bing.com/th/id/OIP.0V7Otsggb8RG9P1hy1RHrwAAAA?rs=1&pid=ImgDetMain" alt="Social platform icon" loading="lazy" width="80" height="80">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <!-- bootstrap 3 affix -->
-    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="anio-actual">2026</span> <span data-i18n="footer.createdBy">Created By</span> <a href="https://www.instagram.com/fly.creativos/" target="_blank" rel="noopener noreferrer">Fly Creativos</a></p>
+    </div>
+  </footer>
 
-    <!-- Isotope  -->
-    <script src="assets/vendors/isotope/isotope.pkgd.js"></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
 
-    <!-- JohnDoe js -->
-    <script src="assets/js/johndoe.js"></script>
-
+  <!-- VISOR FLOTANTE (LIGHTBOX PARA IMÁGENES Y VIDEOS) -->
+  <div id="media-lightbox" class="lightbox is-hidden" role="dialog" aria-modal="true" aria-label="Media viewer">
+    <div class="lightbox__backdrop"></div>
+    <div class="lightbox__dialog">
+      <button type="button" id="lightbox-close" class="lightbox__close" aria-label="Close viewer">&times;</button>
+      <div id="lightbox-stage" class="lightbox__stage"></div>
+      <p id="lightbox-caption" class="lightbox__caption"></p>
+    </div>
+  </div>
 </body>
-
 </html>
